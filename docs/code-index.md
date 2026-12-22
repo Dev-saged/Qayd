@@ -689,3 +689,183 @@ signIn | fn | backend/scripts/smoke-admin.mjs:22
 post | fn | backend/scripts/smoke-admin.mjs:29
 readAs | fn | backend/scripts/smoke-admin.mjs:32
 writeAs | fn | backend/scripts/smoke-admin.mjs:33
+
+<!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
+## Code index (auto)
+> 120 ملفاً · 15758 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: QaydRepo.kt 1108 · AdminScreen.kt 710 · QaydShell.kt 637 · MessagesScreen.kt 500 · AppRoot.kt 480 · home-directions.html 467 · index.js 463 · OrdersPage.kt 433
+
+### ./
+- CLAUDE.md (54)
+- README.md (39)
+- build.gradle.kts (7)
+- settings.gradle.kts (19)
+- version.json (8)
+### .github/workflows/
+- build.yml (131)
+- repomap.yml (41)
+- unpack-zip.yml (79)
+### app/
+- build.gradle.kts (140)
+- google-services.json (48)
+### app/src/main/
+- AndroidManifest.xml (115)
+### app/src/main/java/dev/saged/qayd/
+- MainActivity.kt (42): MainActivity
+### app/src/main/java/dev/saged/qayd/config/
+- BrandConfig.kt (63): BrandConfig
+### app/src/main/java/dev/saged/qayd/data/
+- Batteries.kt (47): WarrantyState, BattSale, ScrapOut, BatteryState, NewBattery
+- Business.kt (17): BizType
+- Holds.kt (28): HoldStatus, Hold
+- Ledger.kt (222): TxKind, ExpenseCategory, Customer, Tx, Recurring, CustomerBalance, RecurringStatus +3
+- Models.kt (102): Role, Module, SyncState, Account, Shop, NewShop, QaydError +2
+- Orders.kt (50): MenuItem, OrderType, OrderStatus, OrderLine, Order, NewOrder, List
+- Platform.kt (20): Plan, Presence, Payment, Broadcast
+- Power.kt (55): Reading, Subscriber, PowerState
+- QaydRepo.kt (1108): QaydRepo
+- Reports.kt (65): Report, Ledger.report, Ledger.topCustomers
+- Sms.kt (104): SmsStatus, SmsMsg, Gateway, TemplateKind, Template, Templates, SmsSettings +2
+- Stock.kt (70): Product, MoveKind, Move, ProductStock, StockState, NewProduct
+- Suppliers.kt (41): Supplier, STxKind, STx, SupplierBalance, SupplierState
+- Team.kt (79): Perm, Member, Access, AuditEntry, ShiftTotals, Ledger.shift, CashClose +1
+### app/src/main/java/dev/saged/qayd/gateway/
+- GatewayService.kt (191): GatewayService
+### app/src/main/java/dev/saged/qayd/notify/
+- PsAlarms.kt (86): PsAlarms, PsAlarmReceiver
+- SmsSchedule.kt (167): SmsSchedule, SmsScheduleReceiver, GatewayCheck
+### app/src/main/java/dev/saged/qayd/pdf/
+- QaydPdf.kt (359): QaydPdf
+### app/src/main/java/dev/saged/qayd/system/
+- AccountVault.kt (94): AccountVault
+- AppLock.kt (37): AppLock
+- AutoBackup.kt (27): AutoBackup
+- Backup.kt (56): Backup
+- BtPrinter.kt (128): BtPrinter
+- DeviceId.kt (16): DeviceId
+- InstallReceiver.kt (18): InstallReceiver
+- Perms.kt (65): Perms
+- QaydFiles.kt (54): QaydFiles
+- QaydWidget.kt (57): QaydWidget
+- SavedLogins.kt (62): SavedLogins
+- ThemePref.kt (23): ThemePref
+- Updater.kt (87): AppUpdate, Updater
+- Updates.kt (71): NoteSection, Release, Updates
+### app/src/main/java/dev/saged/qayd/ui/
+- AppRoot.kt (480): AppRoot
+- AppViewModel.kt (65): Session, Op, AppViewModel
+### app/src/main/java/dev/saged/qayd/ui/admin/
+- AdminScreen.kt (710): AdminScreen, ServerOps
+### app/src/main/java/dev/saged/qayd/ui/auth/
+- LoginScreen.kt (160): LoginScreen
+### app/src/main/java/dev/saged/qayd/ui/batteries/
+- BatteriesPage.kt (267): BatteriesPage
+### app/src/main/java/dev/saged/qayd/ui/components/
+- Avatars.kt (152): Avatar, AvatarPicker
+- Chrome.kt (177): SyncChip, IconTile, ActionRow, QSheet, LockedCard, PaidSheet
+- Components.kt (187): rememberMotionEnabled, Modifier.entrance, Modifier.pressScale, rememberNow, T, QIcon, Ring +3
+- Forms.kt (249): QField, QButton, QSwitchRow, QStepper, QNotice, SwitchItem, QSwitchGroup
+- Numpad.kt (190): PadChip, NumpadBody, NumpadSheet
+### app/src/main/java/dev/saged/qayd/ui/customers/
+- CustomerPage.kt (155): CustomerPage
+- CustomersScreen.kt (136): CustomersScreen
+### app/src/main/java/dev/saged/qayd/ui/expenses/
+- ExpensesPage.kt (197): ExpensesPage
+### app/src/main/java/dev/saged/qayd/ui/holds/
+- HoldsPage.kt (216): HoldActions, HoldsPage
+### app/src/main/java/dev/saged/qayd/ui/home/
+- HomeModels.kt (34): PsSlot, idleSlots, SampleHome
+- HomeScreen.kt (422): HomeScreen
+### app/src/main/java/dev/saged/qayd/ui/icons/
+- QIcons.kt (118): QIcons
+### app/src/main/java/dev/saged/qayd/ui/messages/
+- MessagesScreen.kt (500): smsVars, MessagesScreen, SendSheet, TemplatesPage, openWhatsApp
+### app/src/main/java/dev/saged/qayd/ui/money/
+- MoneyPages.kt (225): TransfersPage, PayerSheet, CashClosePage
+### app/src/main/java/dev/saged/qayd/ui/more/
+- DevCard.kt (138): DevCard, DevFooter
+- MoreScreen.kt (245): MoreScreen
+### app/src/main/java/dev/saged/qayd/ui/orders/
+- OrdersPage.kt (433): OrderActions, OrdersPage, PrintSheet
+### app/src/main/java/dev/saged/qayd/ui/perms/
+- PermissionsScreen.kt (181): PermissionsScreen, RestrictedSmsSheet
+### app/src/main/java/dev/saged/qayd/ui/power/
+- PowerPage.kt (177): PowerPage
+### app/src/main/java/dev/saged/qayd/ui/ps/
+- PsSheets.kt (99): PsStartSheet, PsSessionSheet
+### app/src/main/java/dev/saged/qayd/ui/reports/
+- ReportsPage.kt (130): ReportsPage
+### app/src/main/java/dev/saged/qayd/ui/shell/
+- QaydShell.kt (637): Tab, MoreNav, QaydShell
+- ShellSheets.kt (216): ShopActions, PadRequest, PricesSheet, NewActionSheet, CustomerPickerSheet, NewCustomerForm, ConfirmDeleteSheet
+### app/src/main/java/dev/saged/qayd/ui/stock/
+- StockActions.kt (21): StockActions
+- StockPage.kt (342): rememberScanner, StockPage
+### app/src/main/java/dev/saged/qayd/ui/suppliers/
+- SuppliersPage.kt (169): SuppliersPage
+### app/src/main/java/dev/saged/qayd/ui/team/
+- ResetPassword.kt (73): suggestPassword, ResetPasswordPanel
+- TeamPages.kt (165): TeamPage, AuditPage
+### app/src/main/java/dev/saged/qayd/ui/theme/
+- Theme.kt (84): Palette, oklch, paletteOf, Type, QaydTheme
+### app/src/main/java/dev/saged/qayd/ui/updates/
+- UpdateUi.kt (191): UpdateLayer, UpdatesPage
+### app/src/main/java/dev/saged/qayd/ui/util/
+- Format.kt (46): ltr, money, cur, balanceText, clock, dayLabel, norm
+### app/src/main/java/dev/saged/qayd/ui/voice/
+- VoiceUi.kt (264): VoiceRecordSheet, VoiceInboxPage
+### app/src/main/java/dev/saged/qayd/voice/
+- VoiceInbox.kt (158): VoiceEntry, VoiceInbox
+- VoiceParse.kt (86): VoiceParse
+### app/src/main/res/drawable/
+- ic_launcher_background.xml (16)
+- ic_launcher_foreground.xml (11)
+- ic_launcher_monochrome.xml (8)
+- qayd_logo.xml (24)
+- widget_bg.xml (7)
+- widget_btn.xml (6)
+- widget_btn2.xml (6)
+- widget_rule.xml (5)
+### app/src/main/res/layout/
+- widget_qayd.xml (145)
+### app/src/main/res/mipmap-anydpi-v26/
+- ic_launcher.xml (7)
+### app/src/main/res/values/
+- strings.xml (6)
+- themes.xml (18)
+### app/src/main/res/xml/
+- file_paths.xml (7)
+- widget_qayd_info.xml (15)
+### app/src/test/java/dev/saged/qayd/
+- ShellSnapshotTest.kt (270): ShellSnapshotTest
+### backend/
+- firestore.rules (214)
+### backend/scripts/
+- deploy-rules.mjs (21)
+- google.mjs (52): loadSa, b64u, accessToken, call, customToken
+- init-config.mjs (17)
+- set-super-admin.mjs (19)
+- smoke-admin.mjs (124): check, idTokenFor, signIn, post, readAs, writeAs
+### backend/worker/src/
+- index.js (463): Fail, json, accessToken, google, jwks, verifyIdToken, toValue +27
+### brand/concepts/
+- icons.js (123): defs, icon, dia, wrap, grid
+- sheet.html (49)
+- sheet2.html (49)
+### brand/tools/
+- make_kufi_icon.py (39): grad, background, mark
+### docs/
+- ROADMAP.md (47)
+- SETUP.md (41)
+- SPEC.md (166)
+- repo-map.md (124)
+### prototype/
+- home-directions.html (467)
+### secrets/
+- README.md (15)
+- firebase-admin.json (14)
+### tools/
+- gen-code-index.py (23)
+- repomap.py (146): files, symbols, build, main
+- ui_audit.py (107): kt_files, audit, top, render, main
+<!-- repomap:auto:end -->
