@@ -692,7 +692,7 @@ writeAs | fn | backend/scripts/smoke-admin.mjs:33
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 120 ملفاً · 15758 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> 120 ملفاً · 15763 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
 > الأكبر: QaydRepo.kt 1108 · AdminScreen.kt 710 · QaydShell.kt 637 · MessagesScreen.kt 500 · AppRoot.kt 480 · home-directions.html 467 · index.js 463 · OrdersPage.kt 433
 
 ### ./
@@ -866,6 +866,6 @@ writeAs | fn | backend/scripts/smoke-admin.mjs:33
 - firebase-admin.json (14)
 ### tools/
 - gen-code-index.py (23)
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 - ui_audit.py (107): kt_files, audit, top, render, main
 <!-- repomap:auto:end -->
